@@ -1,0 +1,452 @@
+/* Адаптация */
+@media (max-width: 992px) {
+    .events-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+    
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 768px) {
+    .events-grid, .news-grid {
+        grid-template-columns: 1fr;  /* Одна колонка */
+    }
+    .card-image, .news-img {
+        height: auto;
+    }
+}
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    h1, h2 {
+        font-size: 1.5rem;
+    }
+    p {
+        font-size: 0.9rem;
+    }
+}
+@media (max-width: 576px) {
+    .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    }
+            
+.card-content {
+    padding: 20px;
+}
+            
+.card-meta {
+    flex-wrap: wrap;
+    gap: 10px;
+    }
+}
+
+footer {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+.button {
+    margin-top: 10px;
+    appearance: none;
+    border: 5;
+    border-color:rgb(212, 106, 13);
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-size: 16px;
+    float: right;
+    margin-right:15px;
+    margin-top: 15px;
+}
+.form{
+    appearance: none;
+    border: 5;
+    border-color:brown;
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-size: 16px;
+    float: right;
+    margin-right:15px;
+    margin-top: 15px;
+}
+.logo-container{
+    display:flex;
+    align-items: left;
+}
+.logo{
+    width: 100px;
+    height: 50px;
+    float:left;
+}
+.logo-text{
+    margin-left: 10px;
+    font-size: 40px;
+}
+
+
+.absolute-footer {
+    background: #b12121;
+    color: #fff;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding: 30px 0 20px;
+    
+}
+
+.absolute-wrapper {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-item {
+    flex: 1;
+    min-width: 250px;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-item strong {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.social-minimal {
+    color: #ffffff;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.bottom-row {
+    border-top: 1px solid #000000;
+    padding-top: 20px;
+    margin-bottom: 0;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.social-icon {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    color: #000000;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.site-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+}
+
+.footer {
+    margin-top: auto; 
+    width: 100%;
+    background: #1a1a1a;
+    color: white;
+    padding: 40px 0 0 0; 
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    padding-bottom: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Основной контент */
+.main-content {
+    padding: 20px 0;
+}
+
+/* Заголовок секции */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #b12121;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #7e181d, #d6681f);
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 20px auto 0;
+}
+
+/* Фильтры категорий */
+.category-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 25px;
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 30px;
+    font-weight: 600;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background: #e47a23;
+    color: white;
+    border-color: #ffffff;
+}
+
+/* Сетка карточек */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Карточка мероприятия */
+.event-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.event-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-category {
+    display: inline-block;
+    background: #e8eaf6;
+    color: #b12121;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    align-self: flex-start;
+}
+
+.card-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #b12121;
+    line-height: 1.3;
+}
+
+.card-description {
+    color: #666;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.card-meta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.card-meta i {
+    margin-right: 8px;
+}
+
+.card-meta span {
+    margin-right: 20px;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.card-price {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #000000;
+}
+
+.card-price.free {
+    color: #28a723;
+}
+
+.card-btn {
+    background: #e47a23;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+.card-btn1{
+    background: #9e231a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.card-btn:hover {
+    background: #c24141;
+}
+/* Баннер */
+.featured-banner {
+    background: linear-gradient(rgba(212, 106, 13), rgb(201, 34, 22, 0.9)), 
+        url('https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 40px;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.banner-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.banner-text {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.banner-btn {
+    background: white;
+    color: #b62a2a;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.banner-btn:hover {
+    background: #e8eaf6;
+    transform: translateY(-3px);
+}
+
+        

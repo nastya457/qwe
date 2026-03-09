@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мероприятия | Гид Сити Центр</title>
+    <link rel="stylesheet" href="events.css">
+</head>
+<body>
+    <header>
+        <div classs="logo-container">
+            <a href="index.html"><img src="logo.webp" alt="logo" class="logo"></a>
+            <a href="index.html"><span class="logo-text">Гид Сити Центр</span></a>
+            <button class="button"> <a href="avtoriz.php">Авторизация</a></button>
+            <button class="button"> <a href="reg.php">Регистрация</a></button>
+            <button class="form"> <a href="kontakt.html">Контакты</a></button>
+            <button class="form"> <a href="onas.html">О нас</a></button>
+            <button class="form"> <a href="novosti.html">Новости</a></button>
+            <button class="form"> <a href="events.html">Мероприятия</a></button>
+        </div>
+    </header>
+<main>
+
+</main>
+
+<main class="container main-content">
+    <div class="section-header">
+        <h1 class="section-title">Предстоящие мероприятия</h1>
+        <p class="section-subtitle">Откройте для себя самые интересные события в центре городе. Концерты, фестивали и многое другое ждут вас!</p>
+    </div>
+
+    <div class="category-filters">
+        <button class="filter-btn active" data-category="all">Все мероприятия</button>
+        <button class="filter-btn" data-category="music">Музыка</button>
+        <button class="filter-btn" data-category="art">Искусство</button>
+        <button class="filter-btn" data-category="food">Гастрономия</button>
+        <button class="filter-btn" data-category="sport">Спорт</button>
+        <button class="filter-btn" data-category="family">Семейные</button>
+    </div>
+
+    <div class="events-grid">
+        <div class="event-card" data-category="music">
+            <img src="gaz.webp" 
+                    alt="Джазовый вечер на набережной" 
+                    class="card-image">
+            <div class="card-content">
+                <span class="card-category">Музыка</span>
+                <h3 class="card-title">Джазовый вечер на набережной</h3>
+                <p class="card-description">
+                    Уникальная возможность насладиться живыми выступлениями джазовых коллективов под открытым небом. 
+                    Вечер наполнен атмосферой ретро и современными аранжировками.
+                </p>
+                <div class="card-meta">
+                    <span><i class="far fa-calendar"></i> 20 августа 2026</span>
+                    <span><i class="far fa-clock"></i> 17:00 - 20:00</span>
+                </div>
+                <div class="card-actions">
+                    <div class="card-price free">Вход свободный</div>
+                    <a href="reg.php" class="card-btn">Записаться</a>
+                </div>
+            </div>
+        </div>
+
+    <div class="event-card" data-category="art">
+        <img src="cart2.webp" 
+                alt="Выставка современного искусства" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Искусство</span>
+            <h3 class="card-title">Выставка современного искусства "Городские слои"</h3>
+            <p class="card-description">
+                Экспозиция работ молодых художников, исследующих тему городской среды, архитектуры и человеческих отношений. 
+                Интерактивные инсталляции и мультимедийные проекты.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 15-30 сентября 2026</span>
+                <span><i class="far fa-clock"></i> 10:00 - 20:00</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price free">450 ₽</div>
+                <a href="reg.php" class="card-btn">Записаться</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-card" data-category="food">
+        <img src="kart3.webp" 
+                alt="Фестиваль уличной еды" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Гастрономия</span>
+            <h3 class="card-title">Фестиваль уличной еды "Вкусы мира"</h3>
+            <p class="card-description">
+                Гастрономическое путешествие по континентам: азиатская, европейская, латиноамериканская кухня от лучших шеф-поваров. 
+                Мастер-классы, дегустации и конкурсы для гурманов.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 22-24 сентября 2025</span>
+                <span><i class="far fa-clock"></i> 12:00 - 22:00</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price">Вход свободный</div>
+                <a href="reg.php" class="card-btn1">Закончилось</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-card" data-category="sport">
+        <img src="run.webp" 
+                alt="Забег по тропе здоровья" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Спорт</span>
+            <h3 class="card-title">Забег по тропе здоровья</h3>
+            <p class="card-description">
+                Захватывающий забег по освещенной тропе в центре города. Участников ждет уникальный маршрут, 
+                световые инсталляции и финишный фестиваль с живой музыкой и угощениями.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 28 сентября 2024</span>
+                <span><i class="far fa-clock"></i> 20:00 - 23:00</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price">Вход свободный</div>
+                <a href="reg.php" class="card-btn1">Закончилось</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-card" data-category="family">
+        <img src="baby.webp" 
+                alt="Детский научный фестиваль" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Семейные</span>
+            <h3 class="card-title">Детский научный фестиваль "Экспериментариум"</h3>
+            <p class="card-description">
+                Интерактивная выставка научных экспериментов, мастер-классы по робототехнике, химические шоу и увлекательные лекции. 
+                Идеально для детей от 5 до 15 лет и их родителей.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 29 июля 2026</span>
+                <span><i class="far fa-clock"></i> 11:00 - 18:00</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price free">600 ₽</div>
+                <a href="reg.php" class="card-btn">Записаться</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-card" data-category="music">
+        <img src="cart3.webp" 
+                alt="Классическая музыка на заднем выходи Сити Центра" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Музыка</span>
+            <h3 class="card-title">Классическая музыка на заднем выходе Сити Центра</h3>
+            <p class="card-description">
+                Произведения Баха, Моцарта и Чайковского в исполнении камерного оркестра в акустике старинного собора. 
+                Уникальная атмосфера и неповторимое звучание классических шедевров.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 1 октября 2025</span>
+                <span><i class="far fa-clock"></i> 19:30 - 21:30</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price">от 1 500 ₽</div>
+                <a href="reg.php" class="card-btn1">Закончилось</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-card" data-category="art">
+        <img src="cart4.webp" 
+                alt="Мастер-класс по живописи" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Искусство</span>
+            <h3 class="card-title">Мастер-класс по живописи "Городской пейзаж"</h3>
+            <p class="card-description">
+                Научитесь передавать атмосферу города на холсте под руководством профессионального художника. 
+                Все материалы предоставляются, подходит для любого уровня подготовки.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 5 октября 2025</span>
+                <span><i class="far fa-clock"></i> 14:00 - 17:00</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price">2 500 ₽</div>
+                <a href="reg.php" class="card-btn1">Закончилось</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-card" data-category="food">
+        <img src="cart5.webp" 
+                alt="Винная дегустация" 
+                class="card-image">
+        <div class="card-content">
+            <span class="card-category">Гастрономия</span>
+            <h3 class="card-title">Винная дегустация "Искусство сомелье"</h3>
+            <p class="card-description">
+                Экскурсия в мир вин: от классических французских до современных российских. 
+                Узнайте, как правильно выбирать, подавать и сочетать вино с едой от эксперта-сомелье.
+            </p>
+            <div class="card-meta">
+                <span><i class="far fa-calendar"></i> 8 октября 2025</span>
+                <span><i class="far fa-clock"></i> 18:30 - 21:00</span>
+            </div>
+            <div class="card-actions">
+                <div class="card-price">3 200 ₽</div>
+                <a href="reg.php" class="card-btn1">Закончилось</a>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+
+    <footer class="absolute-footer">
+    <div class="absolute-wrapper">
+        <div class="footer-row">
+            <div class="footer-item">
+                <strong>КОНТАКТЫ</strong><br>
+                +7 (4236) 62-39-99 офис<br>
+                +7 (4236) 62-42-22 офис<br>
+                +7 (4236) 70-19-19 администратор<br>
+                г. Находка ул. Проспект Мира, д.65<br>
+                info.citycenter@mail.ru
+            </div>
+            
+            <div class="footer-item">
+                <strong>СОЦИАЛЬНЫЕ СЕТИ</strong><br>
+                <a href="https://vk.com/citycentr_nhk" target="_blank" class="social-icon" aria-label="ВКонтакте">VK</a>
+                <a href="https://t.me/citycentr_nhk" target="_blank" class="social-icon" aria-label="Telegram">TG</a>
+                <a href="https://rutube.ru/channel/44262034/" target="_blank" class="social-icon" aria-label="Rutube">R</a>
+            </div>
+            
+            <div class="footer-item">
+                <strong>ЮРИДИЧЕСКАЯ ИНФОРМАЦИЯ</strong><br>
+                ИП БАБЕНКО ОЛЕГ НИКОЛАЕВИЧ<br>
+                ИНН: 123456789012<br>
+                ОГРНИП: 123456789012345
+            </div>
+        </div>
+        
+        <div class="footer-row bottom-row">
+            <div class="copyright">
+                © 2026 Гид Сити Центр. Все права защищены.
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script>
+
+    document.querySelectorAll('.filter-btn').forEach(button => {
+        button.addEventListener('click', function() {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            this.classList.add('active');
+            
+            const category = this.getAttribute('data-category');
+            
+            document.querySelectorAll('.event-card').forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+    
+    document.querySelectorAll('.event-card').forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        card.style.transitionDelay = `${index * 0.1}s`;
+        observer.observe(card);
+    });
+    
+    document.querySelector('.load-more-btn').addEventListener('click', function() {
+        alert('В реальном приложении здесь загружались бы дополнительные мероприятия с сервера.');
+        const eventsGrid = document.querySelector('.events-grid');
+        const newCard = document.createElement('div');
+        newCard.className = 'event-card';
+        newCard.innerHTML = `
+            <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                    alt="Новое мероприятие" 
+                    class="card-image">
+            <div class="card-content">
+                <span class="card-category">Новое</span>
+                <h3 class="card-title">Скоро новый фестиваль!</h3>
+                <p class="card-description">
+                    Подготовка к масштабному городскому событию. Следите за обновлениями на нашем сайте!
+                </p>
+                <div class="card-meta">
+                    <span><i class="far fa-calendar"></i> Октябрь 2024</span>
+                    <span><i class="far fa-clock"></i> Информация уточняется</span>
+                </div>
+                <div class="card-actions">
+                    <div class="card-price">Цена уточняется</div>
+                    <a href="#" class="card-btn">Подробнее</a>
+                </div>
+            </div>
+        `;
+        
+        newCard.style.opacity = '0';
+        newCard.style.transform = 'translateY(20px)';
+        newCard.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        eventsGrid.appendChild(newCard);
+        
+        setTimeout(() => {
+            newCard.style.opacity = '1';
+            newCard.style.transform = 'translateY(0)';
+        }, 100);
+        
+        observer.observe(newCard);
+
+        setTimeout(() => {
+            newCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 500);
+    });
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if(targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if(targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    document.querySelectorAll('.card-btn').forEach(button => {
+        button.addEventListener('click', function(e) {
+            if(this.getAttribute('href') === '#') {
+                e.preventDefault();
+                const cardTitle = this.closest('.event-card').querySelector('.card-title').textContent;
+                alert(`Вы переходите на страницу мероприятия: "${cardTitle}".\n\nВ реальном приложении здесь была бы отдельная страница с подробной информацией.`);
+            }
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+/* html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+} */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    padding-bottom: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Основной контент */
+.main-content {
+    padding: 20px 0;
+}
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav a {
+        width: 100%;
+        padding: 10px;
+    }
+    section {
+        padding: 15px;
+    }
+}
+@media (max-width: 480px) {
+    section {
+        width: 95%;
+        padding: 10px;
+    }
+    nav a {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+    h2 {
+        font-size: 1.2rem;
+    }
+    p {
+        font-size: 0.95rem;
+    }
+}
+/* Адаптация */
+footer {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+.button {
+    margin-top: 10px;
+    appearance: none;
+    border: 5;
+    border-color:rgb(212, 106, 13);
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-size: 16px;
+    float: right;
+    margin-right:15px;
+    margin-top: 15px;
+}
+.main_img {
+    display: flex;
+    justify-content: center;
+}
+.form{
+    appearance: none;
+    border: 5;
+    border-color:brown;
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-size: 16px;
+    float: right;
+    margin-right:15px;
+    margin-top: 15px;
+}
+.logo-container{
+    display:flex;
+    align-items: left;
+}
+.logo{
+    width: 100px;
+    height: 50px;
+    float:left;
+}
+.logo-text{
+    margin-left: 10px;
+    font-size: 40px;
+}
+.image1{
+    border-radius: 70px; 
+    padding-top: 25px;
+    display: block;
+    margin: 0 auto; 
+    max-width: 100%; 
+    height: auto; 
+}
+h1{
+    font-size: 2.5rem;
+    color: #b12121;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.section-title {
+    font-size: 2.5rem;
+    color: #b12121;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+.section-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 20px auto 0;
+}
+.image-container {
+    display: flex;
+    justify-content: space-between; /* Разделяет изображения по краям */
+    align-items: center; /* Выравнивание по вертикали */
+    gap: 20px; /* Расстояние между изображениями */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.image-left, .image-right {
+    max-width: 45%; /* Каждое изображение занимает 45% ширины */
+    height: auto;
+    border-radius: 10px; /* Опционально: скругление углов */
+}
+
+.map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+iframe {
+    border-radius: 8px;
+}
+
+
+.absolute-footer {
+    background: #b12121;
+    color: #fff;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding: 30px 0 20px;
+    
+}
+
+.absolute-wrapper {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-item {
+    flex: 1;
+    min-width: 250px;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-item strong {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.social-minimal {
+    color: #ffffff;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.bottom-row {
+    border-top: 1px solid #000000;
+    padding-top: 20px;
+    margin-bottom: 0;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.social-icon {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    color: #000000;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.site-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+}
